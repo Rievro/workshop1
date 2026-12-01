@@ -13,7 +13,10 @@ list-style: none;
     background-color: #1c9a6c;
 
 }
-
+#products {
+    display: grid;
+    grid-template-columns: (1fr 3);
+}
 ul{
     display: flex;
      gap: 1rem; 
@@ -26,14 +29,16 @@ ul{
     text-align: center;
 }
 #content {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+
+flex-wrap: wrap;
     gap: 20px;
 }
 
 .beat {
     background-color: #1c9a6c;
     padding: 15px;
+
 }
 
 body {
