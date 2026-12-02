@@ -12,11 +12,11 @@ $product = $stmt->fetch();
         <div id="contents">
       <h2>Bestellen: <?php echo $product['naam']; ?></h2> 
 
-            <h2><a href="detail.php">&larr; go back</a></h2>
+            <h2><a href="detail.php?id=<?php echo $id; ?>">&larr; go back</a></h2>
                 <h2>map</h2>
                 <img src="Images/Fox.png">
 
-            <form class="formulier">
+            <form action="bedankt.php" method="post" class="formulier">
                 <div class="veld">
                     <label for="voornaam">Voornaam</label>
                     <input type="text" id="voornaam" name="voornaam" placeholder="Bijvoorbeeld: Sanne" required>
@@ -52,8 +52,8 @@ $product = $stmt->fetch();
                 </div>
         </div>
 
-<form action="bedankt.php" method="post" class="formulier">
 
+<input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
         <input type="submit" value="Bestelling plaatsen" class="knop">
         </form>
     <?php

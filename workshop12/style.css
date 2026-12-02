@@ -13,6 +13,10 @@ list-style: none;
     background-color: #1c9a6c;
 
 }
+.contents {
+    background-color: #1c9a6c;
+
+}
 
 ul{
     display: flex;
@@ -26,15 +30,10 @@ ul{
     text-align: center;
 }
 #content {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+
     gap: 20px;
 }
 
-.beat {
-    background-color: #1c9a6c;
-    padding: 15px;
-}
 
 body {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
@@ -48,8 +47,11 @@ body {
     margin: 0 0; /* boven en onder 0, links en rechts automatisch */
 }
 .beat {
-    padding: 10px;           /* ruimte binnen het product */
-    margin-bottom: 20px;     /* ruimte onder elk product */
+     background-color: #1c9a6c;
+    padding: 10px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
 }
 .beat img {
     width: 500px;    

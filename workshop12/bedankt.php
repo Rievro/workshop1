@@ -12,6 +12,12 @@ $product = $stmt->fetch();
 ?>
 <?php include "include/header.php"; ?>
 
+<?php $totaal = $aantal * $product['prijs']; ?>
+<p>
+    Aantal: <?php echo htmlspecialchars($aantal); ?><br>
+    Totaal: &euro; <?php echo number_format($totaal, 2, ',', '.'); ?>
+</p
+
 <h2>Bedankt, <?php echo $voornaam; ?>!</h2>
 <p>Je bestelling van de <strong><?php echo $product['naam']; ?></strong> is ontvangen.</p>
 
