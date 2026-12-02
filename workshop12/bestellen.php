@@ -14,7 +14,7 @@ $product = $stmt->fetch();
 
             <h2><a href="detail.php?id=<?php echo $id; ?>">&larr; go back</a></h2>
                 <h2>map</h2>
-                <img src="Images/Fox.png">
+             <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>">
 
             <form action="bedankt.php" method="post" class="formulier">
                 <div class="veld">
