@@ -13,7 +13,7 @@ $product = $stmt->fetch();
 
 
 <?php if ($product) { ?>
-<div id="back"><a href="index.php">&larr; Terug naar alle sneakers</a></div>
+<div id="back"><a href="index.php">&larr; Terug naar alle beats</a></div>
     <div class="beat">
         <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>">
         <div class="content">

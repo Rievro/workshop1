@@ -9,21 +9,25 @@ $product = $stmt->fetch();
 ?>
 <?php include "include/header.php"; ?>
 
-        <div id="contents">
-      <h2>Bestellen: <?php echo $product['naam']; ?></h2> 
+    <div id="contents">
+             <div class= "left">
+              <h2>Bestellen: <?php echo $product['naam']; ?></h2> 
 
-            <h2><a href="detail.php?id=<?php echo $id; ?>">&larr; go back</a></h2>
-                <h2>map</h2>
+             <h2><a href="detail.php?id=<?php echo $id; ?>">&larr; go back</a></h2>
+            </div>
+        <div class="middle">
+         
              <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>">
-
+        </div>
+        <div class="right">
             <form action="bedankt.php" method="post" class="formulier">
                 <div class="veld">
-                    <label for="voornaam">Voornaam</label>
+                    <label for="voornaam">first name</label>
                     <input type="text" id="voornaam" name="voornaam" placeholder="Bijvoorbeeld: Sanne" required>
                 </div>
 
                 <div class="veld">
-                    <label for="achternaam">Achternaam</label>
+                    <label for="achternaam">last name</label>
                     <input type="text" id="achternaam" name="achternaam" required>
                 </div>
 
@@ -33,30 +37,30 @@ $product = $stmt->fetch();
                 </div>
 
                 <div class="veld">
-                    <label for="aantal">Aantal</label>
+                    <label for="aantal">how many</label>
                     <input type="number" id="aantal" name="aantal" min="1" max="10" value="1" required>
                 </div>
                 <div class="veld">
-                    <label for="maat">Maat</label>
+                    <label for="maat">days to deliver</label>
                     <select id="maat" name="maat">
-                        <option value="40">40</option>
-                        <option value="41">41</option>
-                        <option value="42">42</option>
-                        <option value="43">43</option>
-                        <option value="44">44</option>
+                        <option value="40">2</option>
+                        <option value="4">4</option>
+                        <option value="6">6</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
                     </select>
                 </div>
                 <div class="veld vinkje">
                     <input type="checkbox" id="voorwaarden" name="voorwaarden" required>
-                    <label for="voorwaarden">Ik ga akkoord met de voorwaarden</label>
+                    <label for="voorwaarden">i agree with the terms and conditions</label>
+                    </div>
                 </div>
-        </div>
+                
+ </div>
 
 
 <input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
-<div id="id">
-        <input type="submit" value="Bestelling plaatsen" class="knop">
-        </div>
+
         </form>
     <?php
  include "include/footer.php";

@@ -15,13 +15,13 @@ $product = $stmt->fetch();
 <?php $totaal = $aantal * $product['prijs']; ?>
 <div id="thanks">
 <p2>
-    Aantal: <?php echo htmlspecialchars($aantal); ?>
+    amount: <?php echo htmlspecialchars($aantal); ?>
 </p2>
 <p>
-    Totaal: &euro; <?php echo number_format($totaal, 2, ',', '.'); ?>
+    total: &euro; <?php echo number_format($totaal, 2, ',', '.'); ?>
 </p>
 
-<h2>Bedankt, <?php echo $voornaam; ?>!</h2>
-<p4>Je bestelling van de <strong><?php echo $product['naam']; ?></strong> is ontvangen.</p4>
+<h2>thank you for your purchase, <?php echo $voornaam; ?>!</h2>
+<p4>Ur order of the <strong><?php echo $product['naam']; ?></strong> has been recieved.</p4>
 </div>
 <?php include "include/footer.php"; ?>
