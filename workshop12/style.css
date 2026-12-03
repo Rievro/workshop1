@@ -32,8 +32,12 @@ ul{
 #content {
     gap: 20px;
 }
-
-
+#contents {
+          background-color: #1c9a6c;
+}
+#back {
+        background-color: #1c9a6c;
+}
 body {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     color: #333333;
@@ -48,7 +52,7 @@ body {
 .beat {
      background-color: #1c9a6c;
     padding: 10px;
-    margin-bottom: 20px;
+
     display: grid;
     grid-template-columns: repeat(3, 1fr);
 }
@@ -62,4 +66,20 @@ body {
 
 ul{
     list-style: none;
+}
+
+#id{
+       background-color: #1c9a6c;
+}
+h2{
+    margin: 0px;
+    margin-bottom: 10px;
+}
+#thanks {
+  background-color: #1c9a6c;
+ margin: 0px;
+}
+
+p2 {
+     margin-top: 10px;
 }
