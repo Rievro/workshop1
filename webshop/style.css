@@ -1,0 +1,151 @@
+#header {
+    background-color: #111111;
+    color: #ffffff;
+
+ display: flex;
+ flex-flow: row nowrap;
+ justify-content: space-between;
+    font-size: 32px;
+
+list-style: none;
+}
+#content {
+    background-color: #1c9a6c;
+
+}
+.contents {
+    background-color: #1c9a6c;
+
+}
+
+ul{
+    display: flex;
+     gap: 1rem; 
+     list-style: none;
+    }
+#footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #555555;
+  color: white;
+  padding: 40px 4%;
+height: 20vh;
+  box-sizing: border-box;
+  font-family: "Comic Sans MS", sans-serif;
+  font-size: 30px;
+}
+
+
+.collab { 
+text-align: center;
+}
+
+#footer ul {
+    /* hier maakt het dat de bolletjes die je normaal ziet bij de lijstjes weg halen */
+    list-style: none;
+}
+
+#content {
+    gap: 20px;
+}
+#contents {
+    background-color: #1c9a6c;
+    display: grid;
+    grid-template-columns: 1.5fr 0.5fr 4fr;
+    align-items: start;
+
+    gap: 20px;
+    padding: 20px;
+    padding-top: 20px;
+}
+.left {
+    text-align: left;
+}
+
+.middle {
+    display: flex;
+
+    align-items: center;
+}
+
+.middle img {
+    width: 800px;
+    
+    height: 400px;
+ 
+}
+
+.right {
+    font-size: 22px;
+}
+.right button {
+    font-size: 18px;
+    padding: 5px;
+}
+.right input {
+    font-size: 18px;
+    padding: 5px;
+}
+.right select {
+    font-size: 18px;
+    padding: 5px;
+}
+.right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+#back {
+        background-color: #1c9a6c;
+}
+body {
+  font-family: sans-serif;
+    color: #333333;
+    margin: 0;
+    list-style: none;
+}
+
+#container {
+    width: auto;
+    margin: 0 0; /* boven en onder 0, links en rechts automatisch */
+}
+.beat {
+     background-color: #1c9a6c;
+    padding: 10px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.beat img {
+    width: 100%;    
+    height: 20vh;        /* alle productfoto's even breed */
+}
+* {
+    box-sizing: border-box; /* padding telt mee in de breedte */
+}
+
+ul{
+    list-style: none;
+}
+
+#id{
+       background-color: #1c9a6c;
+}
+h2{
+    margin: 0px;
+    margin-bottom: 10px;
+}
+#thanks {
+  background-color: #1c9a6c;
+ margin: 0px;
+ display: flex;
+ flex-wrap: wrap;
+ flex-direction: column;
+ align-items: center;
+ font-size: 30px;
+}
+
+p2 {
+     margin-top: 10px;
+}

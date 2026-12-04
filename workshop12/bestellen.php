@@ -55,12 +55,13 @@ $product = $stmt->fetch();
                     <label for="voorwaarden">i agree with the terms and conditions</label>
                     </div>
                 </div>
-                
  </div>
 
 
 <input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
-
+<div id="id">
+        <input type="submit" value="Bestelling plaatsen" class="knop">
+        </div>
         </form>
     <?php
  include "include/footer.php";
