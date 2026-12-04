@@ -119,7 +119,7 @@ body {
 }
 .beat img {
     width: 100%;    
-    height: 20vh;        /* alle productfoto's even breed */
+    height: 20vh;        /* alle productfotos even breed */
 }
 * {
     box-sizing: border-box; /* padding telt mee in de breedte */
