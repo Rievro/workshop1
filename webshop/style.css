@@ -48,7 +48,6 @@ text-align: center;
 
 #content {
     gap: 20px;
-
 }
 #contents {
     background-color: #1c9a6c;
@@ -68,7 +67,6 @@ text-align: center;
     display: flex;
 
     align-items: center;
-     padding-right: 5px;
 }
 
 .middle img {
@@ -118,7 +116,6 @@ body {
 
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    
 }
 .beat img {
     width: 100%;    
